@@ -1,8 +1,3 @@
-Screenshots
------------
-
-Click to view.
-
 ### Home
 [![Home screen](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_quiz_home_th.png)](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_quiz_home.png)
 
