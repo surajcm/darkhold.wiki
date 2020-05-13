@@ -18,3 +18,12 @@
 
 ### Publish challenge
 [![Login](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_quiz_publish_th.png)](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_quiz_publish.png)
+
+### In the game
+[![Login](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_init_th.png)](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_init.png)
+
+### In the game after selection
+[![Login](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_select_th.png)](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_select.png)
+
+### In the game - result
+[![Login](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_result_th.png)](https://github.com/surajcm/darkhold/raw/master/screens/Darkhold_classroom_game_view_result.png)
