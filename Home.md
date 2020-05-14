@@ -21,6 +21,8 @@ Currently, any logged-in user can upload a set of questions in an excel sheet wi
 * Java 13
 * spring-boot 2.2+
 * Hibernate 5+
-* Bootstrap 4
+* Bootstrap 4.5
 * Gradle 6+
+* Nitrate NoSQL embedded DB
+* HSQL Embedded DB 
 
