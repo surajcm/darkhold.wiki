@@ -1,4 +1,4 @@
-# darkhold
+# Darkhold
 Darkhold is a self-hosted quiz portal, which mimics the fun-filled energetic quiz platform of `kahoot`. We are not related to Kahoot and not planning to steal their functionality, our intention is to provide a similar but limited set of features to the opensource world.
 
 # Features
@@ -10,12 +10,16 @@ Currently, any logged-in user can upload a set of questions in an excel sheet wi
 * Java IDE of your choice ( my choice is Intellij IDEA community edition)
 * Git (without this also it will work fine, as most of the IDEs support direct checkout)
 
-# Steps for testing the Application
+### Steps for testing the Application
 * From git-bash or IntelliJ IDEA, start up the spring boot app (`./build.sh clean bootRun`)
 * We have a hsqldb that is inbuilt and in it
 * The application will be up and running at http://localhost:8181/
 * Try login with the following credentials Username: `admin12345`, password: `admin12345`. 
 * Explore !!!
+
+# Running the app in Docker
+* [Docker Usage](https://github.com/surajcm/darkhold/wiki/Darkhold)
+
 
 # Technologies used
 * Java 16
