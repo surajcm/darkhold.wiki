@@ -17,7 +17,7 @@ services:
     image: surajcm/darkhold
     container_name: darkhold
     volumes:
-      - ./Darkhold/db:/tmp/db
+      - /path/to/Darkhold/Database:/tmp/db
     ports:
       - 8181:8181/tcp
     restart: unless-stopped
