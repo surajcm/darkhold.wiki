@@ -28,4 +28,4 @@ services:
 | :---- | :--- | --- |
 | `/path/to/Darkhold/Database:/tmp/db` | Darkhold database folder. | :heavy_check_mark: |
 | `8181:8181/tcp` | Default Darkhold port. | :x: |
-| `--restart unless-stopped` | Restart container always unlesss stopped manually | :heavy_check_mark: |
+| `restart unless-stopped` | Restart container always unlesss stopped manually | :heavy_check_mark: |
