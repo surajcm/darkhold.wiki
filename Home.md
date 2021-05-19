@@ -18,7 +18,7 @@ Currently, any logged-in user can upload a set of questions in an excel sheet wi
 * Explore !!!
 
 # Running the app in Docker
-* [Docker Usage](https://github.com/surajcm/darkhold/wiki/Darkhold)
+* [Docker Usage](https://github.com/surajcm/darkhold/wiki/Docker)
 
 
 # Technologies used
