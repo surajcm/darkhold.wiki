@@ -3,7 +3,7 @@ Darkhold is a self-hosted quiz portal, which mimics the fun-filled energetic qui
 
 # Features
 Currently, any logged-in user can upload a set of questions in an excel sheet with a [predefined format](https://github.com/surajcm/darkhold/blob/master/dev/darkhold_sample.xlsx). Once the excel is uploaded, the logged-in user can create a challenge and wait for the participants to join.
-Once the participants joined via a quiz pin, the logged-in user can trigger the challenge and run the quiz. The logged-in user can also participate in the quiz and the quiz window will be similar to everyone. We extend the quiz for remote users as well (in the same network / or internet via https://ngrok.com/)
+Once the participants joined via a quiz pin, the logged-in user can trigger the challenge and run the quiz. The logged-in user can also participate in the quiz and the quiz window will be similar to everyone. We extend the quiz for remote users as well (in the same network / or internet via [Ngrok](https://ngrok.com/))
 
 # Running the app in your dev environment
 ## Prerequisites 
