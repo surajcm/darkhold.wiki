@@ -3,17 +3,17 @@ Darkhold is a self-hosted quiz portal, which mimics the fun-filled energetic qui
 
 # Features
 Currently, any logged-in user can upload a set of questions in an excel sheet with a [predefined format](https://github.com/surajcm/darkhold/blob/master/dev/darkhold_sample.xlsx). Once the excel is uploaded, the logged-in user can create a challenge and wait for the participants to join.
-Once the participants join via a quiz pin, the logged-in user can trigger the challenge and run the quiz. The logged-in user can also participate in the quiz and the quiz window will be similar to everyone. We extend the quiz for remote users as well (in the same network / or internet via [Ngrok](https://ngrok.com/))
+Once the participants join via a quiz pin, the logged-in user can trigger the challenge and run the quiz. The logged-in user can also participate in the quiz and the quiz window will be similar for everyone. We extend the quiz for remote users as well (in the same network / or internet via [Ngrok](https://ngrok.com/))
 
 # Running the app in your dev environment
 ## Prerequisites 
-* JDK 11+ (OpenJDK 17 is preferred, although it will work fine on other versions) 
-* Java IDE of your choice ( my choice is Intellij IDEA community edition)
+* JDK 18
+* Java IDE of your choice (I work with Intellij IDEA community edition)
 * Git (without this also it will work fine, as most of the IDEs support direct checkout)
 
 ### Steps for testing the Application
 * From git-bash or IntelliJ IDEA, start up the spring boot app (`./build.sh clean bootRun`)
-* We have built it using H2 database
+* We have built it using the H2 database
 * The application will be up and running at http://localhost:8181/
 * Try login with the following credentials Username: `admin12345`, password: `admin12345`. 
 * Explore !!!
@@ -23,8 +23,8 @@ Once the participants join via a quiz pin, the logged-in user can trigger the ch
 
 
 # Technologies used
-* Java 17
-* spring-boot 2.4+
+* Java 18
+* spring-boot 2.6+
 * Hibernate 5+
 * Bootstrap 4.5
 * Gradle 7+
