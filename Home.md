@@ -7,8 +7,8 @@ Once the participants join via a quiz pin, the logged-in user can trigger the ch
 
 # Running the app in your dev environment
 ## Prerequisites 
-* JDK 18
-* Java IDE of your choice (I work with Intellij IDEA community edition)
+* JDK 19
+* Java IDE of your choice (I work with IntelliJ IDEA community edition)
 * Git (without this also it will work fine, as most of the IDEs support direct checkout)
 
 ### Steps for testing the Application
@@ -22,7 +22,7 @@ Once the participants join via a quiz pin, the logged-in user can trigger the ch
 * [Docker Usage](https://github.com/surajcm/darkhold/wiki/Docker)
 
 # Technologies used
-* Java 18
+* Java 19
 * spring-boot 3+
 * Hibernate 5+
 * Bootstrap 5+
