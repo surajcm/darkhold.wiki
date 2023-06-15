@@ -26,7 +26,7 @@ Once the participants join via a quiz pin, the logged-in user can trigger the ch
 * spring-boot 3+
 * Hibernate 5+
 * Bootstrap 5+
-* Gradle 7+
+* Gradle 8+
 * H2 Embedded DB 
 * Nitrate NoSQL embedded DB
 
